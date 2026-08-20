@@ -1,12 +1,27 @@
 # 赫里翁臻愛 5F-5 租賃專案 (Herion Zhen'ai Residence 5F-5)
 
 > 📍 **台中市西屯區環中路二段 1577 號 5 樓之 5** ｜ 西屯十二期重劃區核心・巴洛克雙塔地標・近新光三越/大遠百/中科園區  
-> 🌐 **線上互動式租賃專頁**: [https://howardliao.github.io/House02/](https://howardliao.github.io/House02/)  
+> 🌐 **線上互動式租賃專頁 (100% 繁中 / EN / 日本語 三語切換)**: [https://howardliao.github.io/House02/](https://howardliao.github.io/House02/)  
 > 📱 **看屋預約專線**: `0975-323161` ｜ **LINE**: `0975-323161` ｜ **591 物件編號**: `21706179` ｜ **物件說明書**: [https://reurl.cc/5XG2X7](https://reurl.cc/5XG2X7)
 
 ---
 
-## 🌟 物件精華特色 (Property Highlights)
+## 🌐 100% 三語切換支援 (Trilingual Support: 繁體中文 / English / 日本語)
+
+本專案線上網頁已全面建置 **繁體中文 (Traditional Chinese)**、**英文 (English)** 與 **日文 (日本語)** 即時一鍵切換功能，完整涵蓋：
+- 導覽列與所有區塊標題、副標題
+- 6 大核心優勢 Bento Grid
+- 13 張高清實景照片、分類標籤與全螢幕 Lightbox 說明
+- 平面格局解構與空間動線分析
+- 智慧租屋預算與 300 億中央租金補貼試算器
+- 8 大頂級飯店式社區公設
+- 地段交通距離矩陣與互動地圖
+- 6 大生活公約與線上房客自評 / LINE 預約自介生成器
+- 房仲標準帶看作業規範與常見問答 (FAQ)
+
+---
+
+## 🌟 物件精華特色 (Property Highlights / 物件の特徴)
 
 - **巴洛克雙塔地標建築**：地上 29 層歐風奢華雙塔地標，挑高大理石迎賓大廳、古典雕花列柱，氣勢非凡。
 - **方正 2 房 2 廳 1 衛 2 陽台**：建坪 **26.23 坪**（主建物 15.4 坪），格局方正，採光極佳，通風對流良好，附前後大陽台與洗衣工作陽台。
@@ -23,26 +38,26 @@
 
 ---
 
-## 📊 基本資料與規格清單 (Property Specifications)
+## 📊 基本資料與規格清單 (Property Specifications / 物件概要)
 
-| 項目 (Item) | 正體中文說明 (Traditional Chinese) | English Description |
-| :--- | :--- | :--- |
-| **社區名稱** | 赫里翁臻愛 (巴洛克式雙塔電梯大樓) | Herion Zhen'ai (Baroque Twin Towers) |
-| **座落地點** | 台中市西屯區環中路二段 1577 號 5 樓之 5 | 5F.-5, No. 1577, Sec. 2, Huanzhong Rd., Xitun Dist., Taichung |
-| **行政生活圈** | 台中市西屯區（十二期重劃區核心圈） | Phase 12 Urban Renewal Living Zone |
-| **建築型態** | 超高層住宅大樓（SRC / RC 鋼筋混凝土） | High-rise Luxury Condominium |
-| **總樓高 / 樓層**| 地上 29 層、地下 4 層 / 本戶位於 5 樓 (5F / 29F) | 29 Floors Total / Unit on 5th Floor |
-| **社區規模** | 總戶數約 432 戶，24 小時飯店式物業管理 | Approx. 432 units, 24H hotel-style security |
-| **權狀建物坪數**| **26.23 坪**（含公設與 B3 機械車位） | 26.23 Ping (incl. Parking & Common Area) |
-| **主建物坪數** | **15.4 坪**（公設比約 34%） | 15.4 Ping indoor net living space |
-| **空間格局** | 2 房 2 廳 1 衛 2 陽台（大陽台、工作陽台） | 2 Bedrooms + 2 Living + 1 Bath + 2 Balconies |
-| **座向朝向** | 坐西南，朝東北 | Facing Northeast, Sitting Southwest |
-| **停車位配賦** | 專屬 B3-138 機下平移機械車位 1 格 ＋ 機車位 1 格 | 1 Mechanical Parking (B3-138) + 1 Scooter Space |
-| **垃圾清運** | B1 專人集中冷藏處理，免追垃圾車 | Centralized 24H refrigerated trash & recycling |
+| 項目 (Item) | 正體中文說明 (Traditional Chinese) | English Description | 日本語 (Japanese) |
+| :--- | :--- | :--- | :--- |
+| **社區名稱** | 赫里翁臻愛 (巴洛克式雙塔電梯大樓) | Herion Zhen'ai (Baroque Twin Towers) | ヘリオン・プレシャス (バロックツインタワー) |
+| **座落地點** | 台中市西屯區環中路二段 1577 號 5 樓之 5 | 5F.-5, No. 1577, Sec. 2, Huanzhong Rd., Xitun Dist. | 台中市西屯区環中路二段1577号5F-5 |
+| **行政生活圈** | 台中市西屯區（十二期重劃區核心圈） | Phase 12 Urban Renewal Living Zone | 西屯第12期重劃区コアエリア |
+| **建築型態** | 超高層住宅大樓（SRC / RC 鋼筋混凝土） | High-rise Luxury Condominium | 高級タワーレジデンス (RC構造) |
+| **總樓高 / 樓層**| 地上 29 層、地下 4 層 / 本戶位於 5 樓 (5F / 29F) | 29 Floors Total / Unit on 5th Floor | 地上29階建 / 所在階 5階 |
+| **社區規模** | 總戶數約 432 戶，24 小時飯店式物業管理 | Approx. 432 units, 24H hotel-style security | 総戸数 約432戸 / 24時間コンシェルジュ管理 |
+| **權狀建物坪數**| **26.23 坪**（含公設與 B3 機械車位） | 26.23 Ping (~86.7 sqm, incl. parking) | 専有面積 26.23坪（約86.7㎡・駐車場込） |
+| **主建物坪數** | **15.4 坪**（公設比約 34%） | 15.4 Ping indoor net living space | 主建物 15.4坪（約50.9㎡・公設比34%） |
+| **空間格局** | 2 房 2 廳 1 衛 2 陽台（大陽台、工作陽台） | 2 Bedrooms + 2 Living + 1 Bath + 2 Balconies | 2LDK 2バルコニー（景観＋物干し） |
+| **座向朝向** | 坐西南，朝東北 | Facing Northeast, Sitting Southwest | 北東向き (坐西南朝東北) |
+| **停車位配賦** | 專屬 B3-138 機下平移機械車位 1 格 ＋ 機車位 1 格 | 1 Mechanical Parking (B3-138) + 1 Scooter Space | B3-138 専用機械式駐車場1台＋バイク置場 |
+| **垃圾清運** | B1 專人集中冷藏處理，免追垃圾車 | Centralized 24H refrigerated trash & recycling | 地下1階 24時間冷蔵ゴミ置場完備 |
 
 ---
 
-## 💰 租賃條件與費用明細 (Rental Terms & Monthly Expenses)
+## 💰 租賃條件與費用明細 (Rental Terms / 賃貸条件)
 
 - **每月房屋租金**：**NT$ 21,999 元 / 月**
 - **每月社區管理費**：**NT$ 3,000 元 / 月**（**已內含專屬機械汽車停車位 1 格與機車位清潔管理費，無需另付車位租金**）
@@ -58,7 +73,7 @@
 
 ---
 
-## 📜 租賃生活公約重點 (House Rules Summary)
+## 📜 租賃生活公約重點 (House Rules Summary / 入居規約)
 
 1. 🚭 **全面嚴格禁菸**：全室內外空間、前後陽台及大樓公共區域全面嚴禁吸菸（含電子煙、加熱菸）與嚼檳榔。
 2. 🐾 **寵物管理規範**：原則上禁止飼養寵物；若有特殊需求需事先取得書面同意並簽訂寵物特約條款。
@@ -71,9 +86,9 @@
 
 ---
 
-## 📞 預約看屋與聯絡資訊 (Booking & Contact)
+## 📞 預約看屋與聯絡資訊 (Booking & Contact / お問い合わせ)
 
-- **房東/聯絡人**：廖倫豪 博士 / Howard Liao
+- **房東/聯絡人**：廖倫豪 博士 / Howard Liao, Ph.D.
 - **看屋專線**：`0975-323161`
 - **LINE ID**：`0975-323161`
 - **591 刊登網址**：[https://rent.591.com.tw/21706179](https://rent.591.com.tw/21706179)
@@ -97,8 +112,8 @@
 
 ```text
 House02/
-├── index.html                   # 完整互動式租賃網頁 (Bilingual, Tailwind, Lucide, Calculators)
-├── README.md                    # 物件完整規格與說明文檔
+├── index.html                   # 完整互動式租賃網頁 (100% 繁中/EN/日本語 三語即時切換)
+├── README.md                    # 物件完整規格與說明文檔 (中英日三語對照)
 ├── RENTAL_GUIDELINES.md         # 租賃生活公約與房仲帶看標準作業規範
 ├── .github/
 │   └── workflows/
